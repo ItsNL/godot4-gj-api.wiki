@@ -85,3 +85,27 @@ func log_in():
 	await GJ.gamejolt_request_completed
 	print("Logged in")
 ```
+
+This is not going to work, because you have to open the session.
+You can do this in two ways:
+1. Create a method `open_session()` and call it every time you need it
+2. Open the session in the same function and ping it so that it never closes (until the game is closed)
+
+Method 2: (This method will also help you to know how many people is playing from your Game Dashboard in GameJolt)
+```
+func log_in():
+	print("Logging in as: ", username)
+	GJ.auth_user(username, token)
+	await GJ.gamejolt_request_completed
+	print("Logged in")
+	GJ.open_session()
+	await GJ.gamejolt_request_completed
+	GJ.ping_session()
+```
+
+### Other methods. (Achieving trophy)
+You can do pretty much everything with every method so that everything is connected.
+```
+func achieve_trophy(trophy_id : int):
+	GJ.set_trophy_achieved(trophy_id)
+```
