@@ -1,12 +1,14 @@
 This is the wiki about Game Jolt API for Godot 4.
 
 ## LET'S START
+### DOWNLOADING
 To start using the Game Jolt API you'll need to download the files from the Releases page or from the [`godot4-implementation`](https://github.com/ItsNL/godot4-gj-api/tree/godot4-implementation).
 
 ![image](https://user-images.githubusercontent.com/109873547/189488256-d7c8abc1-aa79-4523-b440-368fa5e84e50.png)
 
 As you can see in orange, the branch is `godot4-implementation`. Then you can download it by cloning it (red) using git or you can download a ZIP file (purple)
 
+### INSTALLING
 Once you have it downloaded you have to add the src folder (in yellow) into your `addons` folder inside your project. Rename `src` to `gjapi_plugin` as you can see in the image:
 ![image](https://user-images.githubusercontent.com/109873547/189488374-1d58f4b8-fada-48f2-9576-ff387dcf70d2.png)
 
