@@ -103,8 +103,17 @@ func log_in():
 	GJ.ping_session()
 ```
 
+### Connecting the signal
+You'll have to connect the `gamejolt_request_completed` signal
+1.Click on your `GameJoltAPI` node
+2.Connect the signal from the `Node` tab
+![image](https://user-images.githubusercontent.com/109873547/189491700-a8ce232b-3a14-4d19-b3be-9b9aef978d99.png)
+Now, in your script there should be something like this:
+![image](https://user-images.githubusercontent.com/109873547/189491725-7d4bf3d4-6d6b-47f1-a2c1-fb4619544b3d.png)
+
+
 ### Other methods. (Achieving trophy)
-You can do pretty much everything with every method so that everything is connected.
+You can do the same with every method so that everything is connected.
 ```
 func achieve_trophy(trophy_id : int):
 	GJ.set_trophy_achieved(trophy_id)
