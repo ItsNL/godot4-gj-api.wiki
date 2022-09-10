@@ -109,3 +109,7 @@ You can do pretty much everything with every method so that everything is connec
 func achieve_trophy(trophy_id : int):
 	GJ.set_trophy_achieved(trophy_id)
 ```
+
+
+### Note:
+Everything will work if you don't use the `await`. The API automatically queues everything. But it is recommended if you want to debug easier.
